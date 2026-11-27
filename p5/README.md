@@ -152,7 +152,7 @@ El filtro muestra en pantalla la emoción, las tres probabilidades más altas y 
 
 _Limitaciones:_ el modelo sólo se entrenó con el conjunto de datos de arriba y no con caras de webcam, así que funciona peor en la práctica que en test. Con gestos poco exagerados es difícil que salgan `fear`, `sad` o `angry`; en las pruebas, `surprise` y `angry` tienden a aparecer sobre todo al abrir mucho la boca, lo que sugiere que el modelo se apoya demasiado en ese rasgo. Los pesos de corrección están ajustados a mano para una cámara y una persona, no se han validado de forma cuantitativa. Una posible diferencia de encuadre entre las caras del dataset y la caja de YuNet puede contribuir a este desajuste, pero no se ha comprobado.
 
-
+https://github.com/user-attachments/assets/01814986-2ec4-4196-bfcf-525215e993b1
 
 # Prototipo 2: Flappy de nariz
 
@@ -188,7 +188,7 @@ El sombrero se coloca **a partir de los ojos y no de la caja de la cara**, porqu
 
 Además, el movimiento usa el tiempo real entre fotogramas (con un máximo de 0,1 s), de modo que la velocidad del juego no depende de los fotogramas por segundo del equipo.
 
-
+https://github.com/user-attachments/assets/e1cb3190-2fa9-4379-9ab7-255afb7e46f1
 
 # Ejecución
 
